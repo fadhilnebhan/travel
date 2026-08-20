@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sparkles, ArrowUpRight, Check, Send, X, Flame } from 'lucide-react';
+import { Sparkles, ArrowUpRight, Check, Send, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 interface StudioCard {

@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { Quote, ArrowLeft, ArrowRight, TrendingUp, Sparkles, Star } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { useState } from 'react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { motion } from 'motion/react';
 
 interface Testimonial {
   id: string;
