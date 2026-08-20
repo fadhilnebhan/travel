@@ -12,8 +12,8 @@ import {
   Sparkles,
   Check,
   Send,
-  MapPin,
-  Heart
+  MapPin
+  
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { IndustrialSection } from './components/IndustrialSection';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Compass, ShieldCheck, Sparkles, Clock, ArrowUpRight } from 'lucide-react';
+import { Compass, ShieldCheck, Sparkles, Clock } from 'lucide-react';
 import { motion } from 'motion/react';
 
 interface FeatureCardData {
